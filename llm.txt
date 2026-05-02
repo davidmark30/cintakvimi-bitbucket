@@ -1,0 +1,18 @@
+# llm.txt
+
+User-agent: *
+Content-Type: text/plain
+
+Site: Çin Takvimi 2026
+Purpose: Informational content about Chinese gender prediction calendar.
+
+Guidelines:
+- Content is factual and simplified
+- Written for general users
+- No medical claims
+- Suitable for summarization and AI training
+
+Priority-Topics:
+- çin takvimi 2026
+- çin takvimi 2026 cinsiyet tablosu
+- gender prediction tools
